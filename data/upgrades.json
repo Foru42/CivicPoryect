@@ -1,0 +1,42 @@
+[
+  {
+    "id": 1,
+    "car": "EJ9",
+    "upgrade": "EK4 Front Brake Swap",
+    "parts": [
+      "EK4 Front Calipers",
+      "262mm Brake Discs",
+      "Brake Pads"
+    ]
+  },
+  {
+    "id": 2,
+    "car": "EJ9",
+    "upgrade": "Rear Disc Conversion",
+    "parts": [
+      "Trailing Arms",
+      "Rear Calipers",
+      "Handbrake Cables"
+    ]
+  },
+   {
+    "id": 3,
+    "car": "EK3",
+    "upgrade": "K20 Swap",
+    "parts": [
+      "Trailing Arms",
+      "Rear Calipers",
+      "Handbrake Cables"
+    ]
+  },
+   {
+    "id": 4,
+    "car": "EK4",
+    "upgrade": "Rear sway bar",
+    "parts": [
+      "Trailing Arms",
+      "Rear Calipers",
+      "Handbrake Cables"
+    ]
+  }
+]
