@@ -4,6 +4,9 @@ import SearchForm from "@/app/components/SearchForm";
 type Car = {
   id: number;
   name: string;
+  generation: string;
+  body: string;
+  engine: string;
 };
 
 export default async function Home() {
