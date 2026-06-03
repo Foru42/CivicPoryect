@@ -116,3 +116,94 @@ INSERT INTO cars (name, generation, body, engine) VALUES
 ('Honda Civic', '2008-2011', '4 Door Sedan', '1.3 DSi i-VTEC Hybrid'),
 
 ('Honda Civic', '2017-', '4 Door Sedan', '1.5 i-VTEC');
+
+INSERT INTO cars (name, generation, body, engine) VALUES
+
+('Honda Civic', '1979-1982', '5 Door Hatchback', 'De Luxe'),
+
+('Honda Civic', '1995-1997', '5 Door Hatchback', '1.4i'),
+('Honda Civic', '1995-1997', '5 Door Hatchback', '1.5i VTEC-E'),
+('Honda Civic', '1995-1997', '5 Door Hatchback', '1.6i LS'),
+('Honda Civic', '1995-1997', '5 Door Hatchback', '1.6i SR VTEC'),
+
+('Honda Civic', '1997-2001', '5 Door Hatchback', '1.4i'),
+('Honda Civic', '1997-2001', '5 Door Hatchback', '1.5i VTEC-E'),
+('Honda Civic', '1997-2001', '5 Door Hatchback', '1.6i LS'),
+('Honda Civic', '1997-2001', '5 Door Hatchback', '1.8 VTI'),
+('Honda Civic', '1997-2001', '5 Door Hatchback', '2.0i TD'),
+
+('Honda Civic', '2001-2003', '5 Door Hatchback', '1.4i'),
+('Honda Civic', '2001-2003', '5 Door Hatchback', '1.6i'),
+('Honda Civic', '2001-2003', '5 Door Hatchback', '1.7 CTDi'),
+
+('Honda Civic', '2003-2005', '5 Door Hatchback', '1.4i'),
+('Honda Civic', '2003-2005', '5 Door Hatchback', '1.6i'),
+('Honda Civic', '2003-2005', '5 Door Hatchback', '1.7 CTDi'),
+('Honda Civic', '2003-2005', '5 Door Hatchback', '2.0i Sport'),
+
+('Honda Civic', '2005-2008', '5 Door Hatchback', '1.4i'),
+('Honda Civic', '2005-2008', '5 Door Hatchback', '1.8i'),
+('Honda Civic', '2005-2008', '5 Door Hatchback', '2.2i-CTDi'),
+
+('Honda Civic', '2008-2012', '5 Door Hatchback', '1.4i'),
+('Honda Civic', '2008-2012', '5 Door Hatchback', '1.8i'),
+('Honda Civic', '2008-2012', '5 Door Hatchback', '2.2i-CTDi'),
+
+('Honda Civic', '2012-2015', '5 Door Hatchback', '1.4 i-VTEC S/COMFORT'),
+('Honda Civic', '2012-2015', '5 Door Hatchback', '1.4 i-VTEC SPORT'),
+('Honda Civic', '2012-2015', '5 Door Hatchback', '1.6 i-DTEC'),
+('Honda Civic', '2012-2015', '5 Door Hatchback', '1.6 i-DTEC SPORT'),
+('Honda Civic', '2012-2015', '5 Door Hatchback', '1.8 i-VTEC LIFESTYLE/EXECUTIVE'),
+('Honda Civic', '2012-2015', '5 Door Hatchback', '1.8 i-VTEC S/COMFORT'),
+('Honda Civic', '2012-2015', '5 Door Hatchback', '1.8 i-VTEC SPORT'),
+('Honda Civic', '2012-2015', '5 Door Hatchback', '2.2 i-DTEC'),
+('Honda Civic', '2012-2015', '5 Door Hatchback', '2.2 i-DTEC SPORT'),
+
+('Honda Civic', '2015-2017', '5 Door Hatchback', '1.4i'),
+('Honda Civic', '2015-2017', '5 Door Hatchback', '1.6 i-DTEC'),
+('Honda Civic', '2015-2017', '5 Door Hatchback', '1.8i'),
+('Honda Civic', '2015-2017', '5 Door Hatchback', '2.0i Type R'),
+
+('Honda Civic', '2017-2022', '5 Door Hatchback', '1.0 i-VTEC'),
+('Honda Civic', '2017-2022', '5 Door Hatchback', '1.5 i-VTEC'),
+('Honda Civic', '2017-2022', '5 Door Hatchback', '1.6 i-DTEC'),
+('Honda Civic', '2017-2022', '5 Door Hatchback', '2.0 i-VTEC Type R'),
+
+('Honda Civic', '2022-', '5 Door Hatchback', '2.0i Type R'),
+('Honda Civic', '2022-', '5 Door Hatchback', 'e:HEV Advance'),
+('Honda Civic', '2022-', '5 Door Hatchback', 'e:HEV Elegance'),
+('Honda Civic', '2022-', '5 Door Hatchback', 'e:HEV Sport');
+
+INSERT INTO cars (name, generation, body, engine) VALUES
+
+('Honda Civic', '1998-2001', 'Aerodeck', '1.4i S'),
+('Honda Civic', '1998-2001', 'Aerodeck', '1.5i VTEC-E'),
+('Honda Civic', '1998-2001', 'Aerodeck', '1.6i LS'),
+('Honda Civic', '1998-2001', 'Aerodeck', '1.8 VTI'),
+('Honda Civic', '1998-2001', 'Aerodeck', '2.0i TD'),
+
+('Honda Civic', '1983-1987', 'CRX', '1.5'),
+('Honda Civic', '1983-1987', 'CRX', '1.6i 16v'),
+('Honda Civic', '1987-1992', 'CRX', '1.4'),
+('Honda Civic', '1987-1992', 'CRX', '1.5i'),
+('Honda Civic', '1987-1992', 'CRX', '1.6i DOHC'),
+('Honda Civic', '1987-1992', 'CRX', '1.6i VTEC'),
+
+('Honda Civic', '1983-1987', 'Shuttle', '1.5'),
+('Honda Civic', '1983-1987', 'Shuttle', '1.5 4WD'),
+('Honda Civic', '1987-1995', 'Shuttle', '1.4'),
+('Honda Civic', '1987-1995', 'Shuttle', '1.5i'),
+('Honda Civic', '1987-1995', 'Shuttle', '1.6i 4WD'),
+
+('Honda Civic', '2014-2015', 'Tourer', '1.6 i-DTEC'),
+('Honda Civic', '2014-2015', 'Tourer', '1.8 i-VTEC'),
+('Honda Civic', '2015-2017', 'Tourer', '1.6 i-DTEC'),
+('Honda Civic', '2015-2017', 'Tourer', '1.8 i-VTEC'),
+
+('Honda Civic', '1979-1983', 'Wagon', '1.3');
+
+INSERT INTO parts (name, oem, link) VALUES
+('EK4 Front Left Caliper','45019-S04-000',NULL),('EK4 Front Right Caliper','45018-S04-000',NULL),('262mm Front Brake Disc','45251-SCC-901',NULL),('Front Brake Pads','45022-SAA-E51',NULL);
+
+INSERT INTO swap_parts (swap_id,part_id,quantity)
+VALUES(1, 1, 1),(1, 2, 1),(1, 3, 2),(1, 4, 2);

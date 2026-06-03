@@ -11,9 +11,8 @@ type Car = {
 
 export default async function Home() {
 
-  const result = await pool.query(`
-    SELECT * FROM cars
-  `);
+  const result = await pool.query("SELECT * FROM cars");
+  
 
   const cars: Car[] = result.rows;
 
