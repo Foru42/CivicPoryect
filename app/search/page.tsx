@@ -1,4 +1,5 @@
-import { pool } from "@/lib/db";
+import { getSwaps } from "@/lib/repositories/swaps.repository";
+import type { Swaps } from "@/lib/models/swaps.model";
 
 type Props = {
     searchParams: {
@@ -12,42 +13,11 @@ export default async function SearchPage({ searchParams }: Props) {
 
     const { from, to, category } = await searchParams;
 
-    const result = await pool.query(
-        `
-  SELECT
-    swaps.id,
-    swaps.title,
-    swaps.slug,
-    swaps.category,
-    swaps.description,
-    c1.name AS from_car,
-    c2.name AS to_car
-  FROM swaps
-  JOIN cars c1 ON swaps.from_car_id = c1.id
-  JOIN cars c2 ON swaps.to_car_id = c2.id
-  WHERE
-    ($1::int IS NULL OR swaps.from_car_id = $1)
-    AND ($2::int IS NULL OR swaps.to_car_id = $2)
-    AND ($3::text IS NULL OR swaps.category = $3)
-  ORDER BY swaps.id DESC
-  `,
-        [
-            from ? Number(from) : null,
-            to ? Number(to) : null,
-            category || null
-        ]
-    );
-
-    type Swaps = {
-        id: number;
-        title: string;
-        slug: string;
-        category: string;
-        description: string;
-        from_car: string;
-        to_car: string;
-    };
-
+    const result = await getSwaps({
+        from: from ? Number(from) : undefined,
+        to: to ? Number(to) : undefined,
+        category
+    });
 
     const swaps: Swaps[] = result.rows;
 
